@@ -1,0 +1,118 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+*.local
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.kubeconfig
+secrets/
+.secrets/
+.streamlit/secrets.toml
+
+# Cloud and API credentials
+.aws/
+.azure/
+.gcloud/
+service-account*.json
+credentials*.json
+token*.json
+
+# Python environments and packaging
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+.ipython/
+
+# App, OS, and editor local files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local database and runtime files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.log
+*.pid
+
+# Backup/scratch files
+*.bak
+*.backup
+*.orig
+*.tmp
+tmp/
+temp/
+
+# Generated evaluation outputs
+data/runs/
+tableau/exports/
+
+# Large or private datasets by default. Only the small curated demo files
+# below are intentionally allowed for GitHub.
+data/*
+!data/
+!data/policies/
+!data/policies/generic_fintech_infosec_policy.md
+!data/raw/
+!data/raw/policy_qa_examples.csv
+!data/golden/
+!data/golden/policy_qa_golden_50.jsonl
+data/private/
+data/external/
+data/interim/
+data/processed/
+
+# Models, checkpoints, and bulky ML artifacts
+models/
+checkpoints/
+artifacts/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.pkl
+*.joblib
+
+# Codex/agent local workspace metadata
+.agents/
+.codex/
